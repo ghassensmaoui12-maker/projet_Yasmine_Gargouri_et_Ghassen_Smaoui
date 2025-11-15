@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Web Development Student">
+    <meta name="description" content="Tunisia map and practical travel information">
+    <title>Tunisia Tourist Guide - Map & Practical Info</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo-container">
+                <div class="flag-icon">🇹🇳</div>
+                <div class="logo">Tunisia Guide</div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="attractions.html">Attractions</a></li>
+                <li><a href="anthem.html">Anthem & Flag</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <section class="map-section">
+        <div class="container">
+            <h1>Explore Tunisia</h1>
+            
+            <!-- Map -->
+            <div class="map-container">
+                <h2>Interactive Map of Tunisia</h2>
+                <p>Explore Tunisia's major destinations on this interactive map:</p>
+                <div id="tunisia-map" style="height: 600px; border-radius: 8px; margin: 2rem 0; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);"></div>
+            </div>
+
+            <!-- Practical Information -->
+            <div class="practical-info">
+                <h2>Practical Information</h2>
+                
+                <h3>Best Time to Visit</h3>
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th>Season</th>
+                            <th>Months</th>
+                            <th>Temperature</th>
+                            <th>Advantages</th>
+                            <th>Disadvantages</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Spring</td>
+                            <td>March - May</td>
+                            <td>15-28°C</td>
+                            <td>Pleasant weather, blooming flowers</td>
+                            <td>Occasional wind</td>
+                        </tr>
+                        <tr>
+                            <td>Summer</td>
+                            <td>June - August</td>
+                            <td>25-40°C</td>
+                            <td>Beach season, long days</td>
+                            <td>Very hot, crowded</td>
+                        </tr>
+                        <tr>
+                            <td>Autumn</td>
+                            <td>September - November</td>
+                            <td>18-32°C</td>
+                            <td>Warm, fewer tourists</td>
+                            <td>Sea still warm</td>
+                        </tr>
+                        <tr>
+                            <td>Winter</td>
+                            <td>December - February</td>
+                            <td>8-18°C</td>
+                            <td>Quiet, cultural events</td>
+                            <td>Rainy, some closures</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Getting Around Tunisia</h3>
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th>Transport Type</th>
+                            <th>Cost</th>
+                            <th>Best For</th>
+                            <th>Coverage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Louages (Shared Taxis)</td>
+                            <td>Budget-friendly</td>
+                            <td>Inter-city travel</td>
+                            <td>Entire country</td>
+                        </tr>
+                        <tr>
+                            <td>Buses</td>
+                            <td>Very affordable</td>
+                            <td>Long distances</td>
+                            <td>Major routes</td>
+                        </tr>
+                        <tr>
+                            <td>Taxis</td>
+                            <td>Moderate</td>
+                            <td>City travel</td>
+                            <td>Urban areas</td>
+                        </tr>
+                        <tr>
+                            <td>Car Rental</td>
+                            <td>Moderate</td>
+                            <td>Flexibility</td>
+                            <td>Entire country</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Travel Tips</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4>🗣️ Language</h4>
+                        <p>Arabic is the official language, but French is widely spoken. English is common in tourist areas.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>💰 Money Matters</h4>
+                        <p>The Tunisian Dinar (TND) is the currency. ATMs are available in cities. Haggling is common in markets.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🕌 Respect Culture</h4>
+                        <p>Dress modestly, especially near mosques. Remove shoes when entering religious sites.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🏖️ Beach Etiquette</h4>
+                        <p>Respect local customs at beaches. Some areas are more conservative than others.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🍽️ Dining</h4>
+                        <p>Try local restaurants for authentic cuisine. Ramadan affects dining hours - be respectful.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🚕 Transport</h4>
+                        <p>Agree on taxi fares before getting in. Louages are cheap and reliable for inter-city travel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Tunisia Tourist Guide. All rights reserved.</p>
+            <p>Created for educational purposes as a web development project.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize map
+        const map = L.map('tunisia-map').setView([35.8, 9.5], 6);
+        
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors',
+            maxZoom: 19
+        }).addTo(map);
+
+        // Add markers for major attractions
+        const attractions = [
+            { name: 'Tunis', lat: 36.8065, lng: 10.1615, description: 'Capital City' },
+            { name: 'Djerba', lat: 33.8869, lng: 10.9375, description: 'Island Paradise' },
+            { name: 'Carthage', lat: 36.8621, lng: 10.3282, description: 'Ancient Ruins' },
+            { name: 'Tozeur', lat: 33.9197, lng: 8.1338, description: 'Sahara Gateway' },
+            { name: 'Sfax', lat: 34.7406, lng: 10.7603, description: 'Coastal City' }
+        ];
+
+        attractions.forEach(attraction => {
+            L.circleMarker([attraction.lat, attraction.lng], {
+                radius: 8,
+                fillColor: '#d4a574',
+                color: '#8b4513',
+                weight: 2,
+                opacity: 1,
+                fillOpacity: 0.8
+            }).bindPopup(`<strong>${attraction.name}</strong><br>${attraction.description}`).addTo(map);
+        });
+    </script>
+</body>
+</html>
